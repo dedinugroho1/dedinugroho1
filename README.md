@@ -49,7 +49,7 @@ Open-source, multi-tenant website platform for mosques: transparent cash ledger 
 <td width="50%" valign="top">
 
 ### 💼 [Portfolio Web](https://github.com/dedinugroho1/portfolio-web)
-One-page portfolio site for freelance web developers, built from a PRD with AI-assisted development. [Live demo →](https://portfolio-web-pi-orcin.vercel.app)
+Episode 1 of my YouTube series "Bikin Web Apps Pakai AI": a one-page portfolio site for freelance web developers, built from a PRD with AI-assisted development. [Live demo →](https://portfolio-web-pi-orcin.vercel.app)
 
 `Next.js` `TypeScript` `Tailwind CSS`
 
@@ -64,6 +64,16 @@ SaaS tool that turns an app idea into a complete Product Requirements Document, 
 </td>
 </tr>
 </table>
+
+## 📺 YouTube tutorial source code
+
+Every project I build on my YouTube series **"Bikin Web Apps Pakai AI"** (*Build Web Apps with AI*) gets its own public repo here, so you can **clone it, star it, fork it** and build along. Apps go from simple landing pages to full SaaS, built only with Claude Code & Google Antigravity.
+
+| Ep. | Project | Stack | Links |
+| :-: | --- | --- | --- |
+| 1 | **Portfolio Web** – one-page portfolio for freelance web developers | Next.js, TypeScript, Tailwind CSS | [Code](https://github.com/dedinugroho1/portfolio-web) · [Demo](https://portfolio-web-pi-orcin.vercel.app) |
+
+👉 **[Browse all tutorial repos](https://github.com/dedinugroho1?tab=repositories&q=topic%3Abikin-web-apps-pakai-ai)** · [Subscribe on YouTube](https://www.youtube.com/@dedinugroho1?sub_confirmation=1) · Found it useful? Leave a ⭐ on the repo!
 
 ## 🛠️ Tech stack
 
@@ -84,7 +94,7 @@ SaaS tool that turns an app idea into a complete Product Requirements Document, 
 
 ## 🎥 What I'm working on
 
-- 📺 **"Build Web Apps with AI" series** on YouTube – building popular apps from scratch with Claude Code & Google Antigravity, from landing pages to full SaaS, with the source code shared here
+- 📺 Daily uploads of **"Bikin Web Apps Pakai AI"** on YouTube, with every finished app published here as an open-source repo
 - 🔁 More n8n automation templates and AI agent workflows
 - 🌱 Growing WebMasjid as a free platform for mosques across Indonesia
 
