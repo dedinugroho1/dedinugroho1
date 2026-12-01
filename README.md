@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=180&section=header&text=Dedi%20Nugroho&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20Apps%20%E2%80%A2%20Agents%20%26%20Automation&descSize=16&descAlignY=58" alt="Dedi Nugroho" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=200&section=header&text=Dedi%20Nugroho&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Apps%20%7C%20Agents%20and%20Automation&descSize=18&descAlignY=60" alt="Dedi Nugroho - Full Stack Developer, AI Apps, Agents and Automation" width="100%" />
 
 **I build AI-powered web apps, SaaS products and n8n automations, and teach developers to do the same.**
 
